@@ -124,7 +124,7 @@
   const osInstallData = {
     macos: {
       file: "SoundApp-4.0.0-macOS-arm64.dmg",
-      href: "/downloads/SoundApp-4.0.0-macOS-arm64.dmg",
+      href: "downloads/SoundApp-4.0.0-macOS-arm64.dmg",
       label: "macOS",
       title: "macOS 13+ (Apple Silicon)",
       backend: "COREAUDIO DIRECT MIX",
@@ -139,7 +139,7 @@
     },
     linux: {
       file: "Q-Audio-4.0.0-linux-x86_64.tar.gz",
-      href: "/downloads/Q-Audio-4.0.0-linux-x86_64.tar.gz",
+      href: "downloads/Q-Audio-4.0.0-linux-x86_64.tar.gz",
       label: "Linux",
       title: "Linux (x86_64)",
       backend: "ALSA / PIPEWIRE / PULSE",
@@ -154,7 +154,7 @@
     },
     windows: {
       file: "Q-Audio-4.0.0-windows-x86_64.zip",
-      href: "/downloads/Q-Audio-4.0.0-windows-x86_64.zip",
+      href: "downloads/Q-Audio-4.0.0-windows-x86_64.zip",
       label: "Windows",
       title: "Windows 10 / 11 (x64)",
       backend: "WASAPI DIRECT MIX",
@@ -169,12 +169,12 @@
     },
     android: {
       file: "Q-Audio-4.0.0-android.apk",
-      href: "/downloads/Q-Audio-4.0.0-android.apk",
+      href: "downloads/Q-Audio-4.0.0-android.apk",
       label: "Android",
       title: "Android 10+ (API 29+)",
       backend: "MEDIAPROJECTION / OPUS",
       pkgLabel: "DIRECT .APK",
-      step1Title: "Install Q Audio APK",
+      step1Title: "Install Q APK",
       step1Desc: "Install Q-Audio-4.0.0-android.apk on your phone, or skip the APK using --adb mode on desktop.",
       step2Title: "Auto-Discovery",
       step2Desc: "Select USB, Wi-Fi (Bonjour/NSD), or Tailscale and tap Start Streaming. Pause/resume anytime.",

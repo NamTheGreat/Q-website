@@ -374,10 +374,10 @@
       ctx.font = "700 23px system-ui, -apple-system, Segoe UI, sans-serif";
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Q AUDIO", 76, 33);
+      ctx.fillText("Q", 76, 33);
       ctx.fillStyle = "rgba(160,200,180,0.6)";
       ctx.font = "500 16px ui-monospace, Menlo, monospace";
-      ctx.fillText("LIVE MIX", 204, 33);
+      ctx.fillText("LIVE MIX", 126, 33);
       ctx.textAlign = "right";
       ctx.fillText("48 kHz · 24-bit", w - 30, 33);
 
